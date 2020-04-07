@@ -1,0 +1,9 @@
+Welcome to the PrismHierarchicalNavigator wiki!
+This Tool dependent Prism Library and create structure for prism app. this structure provide Content map for your app which user can navigate between views with this Content Map.
+There is a service in this tools to register view with extra content which view can have to Content Map.
+this Content Map has a Tree hierarchical Structure, it means you can register Views under other views and as the same way other view can be registered into another View.
+You can add Section to your AppConfig to customize this tool, you can change Region Name that Involved
+ in this Tool. you can add Root Node and Name it.
+in this Tool we need 3 Region at minimum: Content Region that shows View on itself, ContentMap Region that responsible for Showing Content Map of your Views, and Header Region that shows Active View and View which has been registered.
+
+Run Demo, And Enjoy....
